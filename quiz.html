@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>quiz app</title>
+
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>quiz app</h1>
+
+      <div id="start-screen" class="start-screen">
+        <p>Test your knowledge with a few quick questions.</p>
+        <button id="start-btn" class="start-btn">Start Quiz</button>
+      </div>
+
+      <div id="quiz-section" class="quiz" hidden>
+        <h2 id="question">Your Questions</h2>
+        <div id="answer-buttons"></div>
+      </div>
+
+      <button id="next-btn" class="next-btn" hidden>Next</button>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
